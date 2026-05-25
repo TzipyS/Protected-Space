@@ -1,0 +1,16 @@
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\bin\Debug\net8.0\Bll.deps.json
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\bin\Debug\net8.0\Bll.dll
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\bin\Debug\net8.0\Bll.pdb
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\bin\Debug\net8.0\Core.dll
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\bin\Debug\net8.0\Core.pdb
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.csproj.AssemblyReference.cache
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.AssemblyInfoInputs.cache
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.AssemblyInfo.cs
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.csproj.CoreCompileInputs.cache
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.sourcelink.json
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.csproj.Up2Date
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.dll
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\refint\Bll.dll
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\Bll.pdb
+C:\Users\n0548\Desktop\ProtectedSpaceProjectC#\Bll\obj\Debug\net8.0\ref\Bll.dll

@@ -1,0 +1,579 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\.nuget\\packages\\automapper\\16.1.1\\LICENSE.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\SearchProtectedSpace.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\appsettings.Development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\Bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Bll\\Bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Controllers\\BuildingTypeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\Controllers\\BuildingTypeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IBuildingTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\IBll\\IBuildingTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IGenericServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\IBll\\IGenericServices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\Dal.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\20260514210812_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\Migrations\\20260514210812_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository_BuildingType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\IDal\\IRepository_BuildingType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\IDal\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\SearchProtectedSpace.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\Dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Mapping\\MyProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Mapping\\MyProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\CreateReviewDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\Reviews\\CreateReviewDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\ReviewDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\Reviews\\ReviewDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\CreateShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\Shelter\\CreateShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\UpdateShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\Shelter\\UpdateShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\ShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\Shelter\\ShelterDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\BuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Dto\\BuildingTypes\\BuildingTypeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\ReviewImage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Models\\ReviewImage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Models\\Review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Shelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Models\\Shelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\BuildingType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Models\\BuildingType.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SearchProtectedSpace\\SearchProtectedSpace.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\BuildingTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Bll\\BuildingTypeService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\ProtectedSpacesDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Dal\\ProtectedSpacesDB.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:core\\Class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 293,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SearchProtectedSpace.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "RelativeToolTip": "SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T23:47:49.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.json",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\appsettings.json",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.json",
+              "RelativeToolTip": "SearchProtectedSpace\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T23:18:40.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\appsettings.Development.json",
+              "RelativeToolTip": "SearchProtectedSpace\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T23:22:09.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bll.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\Bll.csproj",
+              "RelativeDocumentMoniker": "Bll\\Bll.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\Bll.csproj",
+              "RelativeToolTip": "Bll\\Bll.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T20:43:54.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BuildingTypeController.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Controllers\\BuildingTypeController.cs",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\Controllers\\BuildingTypeController.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Controllers\\BuildingTypeController.cs",
+              "RelativeToolTip": "SearchProtectedSpace\\Controllers\\BuildingTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:32:15.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IBuildingTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IBuildingTypeService.cs",
+              "RelativeDocumentMoniker": "core\\IBll\\IBuildingTypeService.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IBuildingTypeService.cs",
+              "RelativeToolTip": "core\\IBll\\IBuildingTypeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:24:39.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IGenericServices.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IGenericServices.cs",
+              "RelativeDocumentMoniker": "core\\IBll\\IGenericServices.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IBll\\IGenericServices.cs",
+              "RelativeToolTip": "core\\IBll\\IGenericServices.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T22:20:31.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Dal.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj",
+              "RelativeDocumentMoniker": "Dal\\Dal.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj",
+              "RelativeToolTip": "Dal\\Dal.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T21:28:32.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260514210812_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\20260514210812_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Dal\\Migrations\\20260514210812_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\20260514210812_InitialCreate.cs",
+              "RelativeToolTip": "Dal\\Migrations\\20260514210812_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T21:08:13.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260514210445_m1.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs",
+              "RelativeDocumentMoniker": "Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs",
+              "RelativeToolTip": "Dal\\Migrations\\ProtectedSpacesDBMigrations\\20260514210445_m1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T21:04:45.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MyBuildingTypeReposirory.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs",
+              "RelativeDocumentMoniker": "Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs",
+              "RelativeToolTip": "Dal\\RepositoryDal\\MyBuildingTypeReposirory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:21:17.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRepository_BuildingType.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository_BuildingType.cs",
+              "RelativeDocumentMoniker": "core\\IDal\\IRepository_BuildingType.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository_BuildingType.cs",
+              "RelativeToolTip": "core\\IDal\\IRepository_BuildingType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:06:34.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository.cs",
+              "RelativeDocumentMoniker": "core\\IDal\\IRepository.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\IDal\\IRepository.cs",
+              "RelativeToolTip": "core\\IDal\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T20:02:06.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LICENSE.md",
+              "DocumentMoniker": "C:\\Users\\n0548\\.nuget\\packages\\automapper\\16.1.1\\LICENSE.md",
+              "RelativeDocumentMoniker": "..\\..\\.nuget\\packages\\automapper\\16.1.1\\LICENSE.md",
+              "ToolTip": "C:\\Users\\n0548\\.nuget\\packages\\automapper\\16.1.1\\LICENSE.md [Read Only]",
+              "RelativeToolTip": "..\\..\\.nuget\\packages\\automapper\\16.1.1\\LICENSE.md [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-29T16:39:54.763Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SearchProtectedSpace.http",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.http",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\SearchProtectedSpace.http",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.http",
+              "RelativeToolTip": "SearchProtectedSpace\\SearchProtectedSpace.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-29T16:37:55.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dal.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj",
+              "RelativeDocumentMoniker": "Dal\\Dal.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\Dal.csproj",
+              "RelativeToolTip": "Dal\\Dal.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-27T15:06:29.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Program.cs",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\Program.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\Program.cs",
+              "RelativeToolTip": "SearchProtectedSpace\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:23:09.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyProfile.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Mapping\\MyProfile.cs",
+              "RelativeDocumentMoniker": "core\\Mapping\\MyProfile.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Mapping\\MyProfile.cs",
+              "RelativeToolTip": "core\\Mapping\\MyProfile.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T14:18:02.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\CreateReviewDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\Reviews\\CreateReviewDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\CreateReviewDto.cs",
+              "RelativeToolTip": "core\\Dto\\Reviews\\CreateReviewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:50:51.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReviewDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\ReviewDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\Reviews\\ReviewDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Reviews\\ReviewDto.cs",
+              "RelativeToolTip": "core\\Dto\\Reviews\\ReviewDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:50:37.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateShelterDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\CreateShelterDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\Shelter\\CreateShelterDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\CreateShelterDto.cs",
+              "RelativeToolTip": "core\\Dto\\Shelter\\CreateShelterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:50:15.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateShelterDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\UpdateShelterDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\Shelter\\UpdateShelterDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\UpdateShelterDto.cs",
+              "RelativeToolTip": "core\\Dto\\Shelter\\UpdateShelterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:49:53.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShelterDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\ShelterDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\Shelter\\ShelterDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\Shelter\\ShelterDto.cs",
+              "RelativeToolTip": "core\\Dto\\Shelter\\ShelterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:49:03.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdateBuildingTypeDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs",
+              "RelativeToolTip": "core\\Dto\\BuildingTypes\\UpdateBuildingTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:48:10.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateBuildingTypeDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs",
+              "RelativeToolTip": "core\\Dto\\BuildingTypes\\CreateBuildingTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:47:54.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BuildingTypeDto.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\BuildingTypeDto.cs",
+              "RelativeDocumentMoniker": "core\\Dto\\BuildingTypes\\BuildingTypeDto.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Dto\\BuildingTypes\\BuildingTypeDto.cs",
+              "RelativeToolTip": "core\\Dto\\BuildingTypes\\BuildingTypeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:47:34.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ReviewImage.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\ReviewImage.cs",
+              "RelativeDocumentMoniker": "core\\Models\\ReviewImage.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\ReviewImage.cs",
+              "RelativeToolTip": "core\\Models\\ReviewImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:55:52.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "core\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Review.cs",
+              "RelativeToolTip": "core\\Models\\Review.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:55:29.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Shelter.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Shelter.cs",
+              "RelativeDocumentMoniker": "core\\Models\\Shelter.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\Shelter.cs",
+              "RelativeToolTip": "core\\Models\\Shelter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:55:11.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BuildingType.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\BuildingType.cs",
+              "RelativeDocumentMoniker": "core\\Models\\BuildingType.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Models\\BuildingType.cs",
+              "RelativeToolTip": "core\\Models\\BuildingType.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:54:42.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Core.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Core.csproj",
+              "RelativeDocumentMoniker": "core\\Core.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Core.csproj",
+              "RelativeToolTip": "core\\Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-27T12:30:02.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SearchProtectedSpace.csproj",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "RelativeDocumentMoniker": "SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "RelativeToolTip": "SearchProtectedSpace\\SearchProtectedSpace.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-27T12:31:58.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BuildingTypeService.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\BuildingTypeService.cs",
+              "RelativeDocumentMoniker": "Bll\\BuildingTypeService.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Bll\\BuildingTypeService.cs",
+              "RelativeToolTip": "Bll\\BuildingTypeService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:30:38.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ProtectedSpacesDB.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\ProtectedSpacesDB.cs",
+              "RelativeDocumentMoniker": "Dal\\ProtectedSpacesDB.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\Dal\\ProtectedSpacesDB.cs",
+              "RelativeToolTip": "Dal\\ProtectedSpacesDB.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:29:59.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Class1.cs",
+              "RelativeDocumentMoniker": "core\\Class1.cs",
+              "ToolTip": "C:\\Users\\n0548\\Desktop\\ProtectedSpaceProjectC#\\core\\Class1.cs",
+              "RelativeToolTip": "core\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:28:41.241Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
